@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lecture Notes · 소학행"
+  short_description: "강의자료의 조건·수식·코드를 보존하는 이해 중심 설명노트"
+  default_prompt: "$lecture-notes로 첨부한 강의자료를 원문 조건과 페이지 출처를 보존한 한국어 설명노트로 만들어줘."
