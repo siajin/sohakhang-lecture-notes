@@ -23,6 +23,12 @@ For Codex, copy `skills/lecture-notes` into `~/.codex/skills/lecture-notes` and 
 
 See the [four quality criteria](skills/lecture-notes/references/quality-rubric.md). The supplied example is authored documentation, not a model benchmark. This standalone skill does not reproduce the app's PDF pipeline, concept tree UI, storage or measured generation costs.
 
+## How we tested the guidance in Sohakhaeng
+
+Four reviewers scored notes from six courses and discussed where their criteria diverged. After tuning the LLM judge with TextGrad on five courses at a time, the correlation between held-out note means and human scores rose from 0.871 to 0.962. In a separate comparison, retrieving subject-specific instructions reduced fixed prompt tokens by 28.1% across 53 requests (2.23% of total input). In a 19-request mathematics run, caching reused 89.5% of fixed instruction tokens (4.51% of total input).
+
+These measurements are from the full service. This repository distributes the standalone writing prompt, rubric and examples. [Korean experiment summary](README.ko.md) · [Portfolio and evaluation tables](https://siajin-webtoon-ai.workspace-170469.chatgpt.site/#sohakhaeng)
+
 ## Contribute
 
 Useful feedback includes a small source excerpt you can legally share, the resulting explanation, and the missing condition or unclear passage. See [CONTRIBUTING.md](CONTRIBUTING.md). Do not post private lecture files or personal information.
