@@ -1,5 +1,7 @@
 # Sohakhaeng Lecture Notes
 
+[Open Sohakhaeng](https://sohakhang-app.siajin12.chatgpt.site/)
+
 **Turn lecture slides into explanations you can study from.**
 
 [한국어 안내](README.ko.md) · [Copy the prompt](skills/lecture-notes/references/explanation-prompt.md) · [Example input](examples/activation-functions-source.md) → [Example notes](examples/activation-functions-notes.md)
@@ -27,7 +29,7 @@ See the [four quality criteria](skills/lecture-notes/references/quality-rubric.m
 
 Four reviewers scored notes from six courses and discussed where their criteria diverged. After tuning the LLM judge with TextGrad on five courses at a time, the correlation between held-out note means and human scores rose from 0.871 to 0.962. In a separate comparison, retrieving subject-specific instructions reduced fixed prompt tokens by 28.1% across 53 requests (2.23% of total input). In a 19-request mathematics run, caching reused 89.5% of fixed instruction tokens (4.51% of total input).
 
-These measurements are from the full service. This repository distributes the standalone writing prompt, rubric and examples. [Korean experiment summary](README.ko.md) · [Portfolio and evaluation tables](https://siajin-webtoon-ai.workspace-170469.chatgpt.site/#sohakhaeng)
+These measurements are from the full service. This repository distributes the standalone writing prompt, rubric and examples. [Korean experiment summary](README.ko.md) · [Portfolio and evaluation tables](https://siajin-ai-research.siajin12.chatgpt.site/#sohakhaeng)
 
 ## Contribute
 
